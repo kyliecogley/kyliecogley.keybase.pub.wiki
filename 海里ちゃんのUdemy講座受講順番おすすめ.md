@@ -1,0 +1,11 @@
+普通価格の10％位だったので、すこし購入しましたので、ゆっくりこの順番で受講したら？ ログインしてからこちらをアクセス： 
+
+1. [Webデザイナーのキャリアを未経験からスタートするためのオールインワン講座](https://www.udemy.com/course/web-designer/learn/lecture/12506698)
+1. [プロになる基礎から実践まで！WebデザインからHTML5・CSS3（Sass）でのコーディングを全て学べる講座](https://www.udemy.com/course/web-expert/learn/lecture/9075044)
+1. [初心者向けHTML & CSS基礎講座](https://www.udemy.com/course/htmlcss-s/learn/lecture/9934542#overview)
+1. [Git入門： ノンプログラマーのための Git](https://www.udemy.com/course/git-beginning/learn/lecture/18121727#overview)
+1. [Bootstrap 4 基礎講座](https://www.udemy.com/course/bootstrap4-g/learn/lecture/14864623#overview)
+1. [もう怖くないGit！チーム開発で必要なGitを完全マスター](https://www.udemy.com/course/unscared_git/learn/lecture/6680054#overview)
+1. [ウェブ開発入門完全攻略コース - プログラミング をはじめて学び創れる人へ！](https://www.udemy.com/course/web-application-development/learn/lecture/8721408#overview)
+
+まだありますが、こちらからスタート。
