@@ -11,3 +11,9 @@
 1. [ウェブ開発入門完全攻略コース - プログラミング をはじめて学び創れる人へ！](https://www.udemy.com/course/web-application-development/learn/lecture/8721408#overview)
 
 まだありますが、こちらからスタート。
+
+Affinity社は、Adobe社の競争をしている。受賞しているアプリだが、一定の値段（Adobeは月々）。Affinity Designerは持ってますので使えます。
+
+１． [Affinity Designer（アフィニティデザイナー）の使い方〜基本編](https://www.udemy.com/course/affinity-designer-j/learn/lecture/16630638#overview)
+１． [Affinity Designer(アフィニティデザイナー) 超入門編★テキストと図形ツールを使った簡単ロゴ作成](https://www.udemy.com/course/affinity-designer-k/learn/lecture/17962506#overview)
+
