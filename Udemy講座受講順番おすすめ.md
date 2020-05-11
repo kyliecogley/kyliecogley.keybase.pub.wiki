@@ -14,6 +14,6 @@
 
 Affinity社は、Adobe社の競争をしている。受賞しているアプリだが、一定の値段（Adobeは月々）。Affinity Designerは持ってますので使えます。
 
-１． [Affinity Designer（アフィニティデザイナー）の使い方〜基本編](https://www.udemy.com/course/affinity-designer-j/learn/lecture/16630638#overview)  
-１． [Affinity Designer(アフィニティデザイナー) 超入門編★テキストと図形ツールを使った簡単ロゴ作成](https://www.udemy.com/course/affinity-designer-k/learn/lecture/17962506#overview)
+1. [Affinity Designer（アフィニティデザイナー）の使い方〜基本編](https://www.udemy.com/course/affinity-designer-j/learn/lecture/16630638#overview)  
+1. [Affinity Designer(アフィニティデザイナー) 超入門編★テキストと図形ツールを使った簡単ロゴ作成](https://www.udemy.com/course/affinity-designer-k/learn/lecture/17962506#overview)
 
